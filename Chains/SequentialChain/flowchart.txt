@@ -1,0 +1,55 @@
+┌─────────────────────┐
+│  News Article       │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ Chain 1             │
+│ Summarize Article   │
+└──────────┬──────────┘
+           │
+           ▼
+      Short Summary
+           │
+           ▼
+┌─────────────────────┐
+│ Chain 2             │
+│ Sentiment Analysis  │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ Summary             │
+│ Sentiment           │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ Chain 3             │
+│ Entity Extraction   │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ Summary             │
+│ Sentiment           │
+│ People              │
+│ Organizations       │
+│ Locations           │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ Chain 4             │
+│ Generate Report     │
+│ & Key Takeaways     │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ Final News Report   │
+│ • Summary           │
+│ • Sentiment         │
+│ • Entities          │
+│ • Key Takeaways     │
+└─────────────────────┘
